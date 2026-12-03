@@ -1,7 +1,7 @@
 {
-  "generated": "2026-11-24 12:43",
-  "count": 18,
-  "total_participants": 370,
+  "generated": "2026-12-04 07:06",
+  "count": 19,
+  "total_participants": 390,
   "classes": [
     {
       "date": "2026-03-15",
@@ -110,6 +110,12 @@
       "date_label": "2026年11月23日（月）",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
       "participants": 42
+    },
+    {
+      "date": "2026-12-03",
+      "date_label": "2026年12月3日（木）",
+      "label": "地域の介護予防の集まりでのAI体験",
+      "participants": 20
     }
   ]
 }

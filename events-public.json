@@ -1,8 +1,8 @@
 {
-  "generated": "2026-11-24 12:43",
+  "generated": "2026-12-04 07:06",
   "stats": {
-    "held_count": 17,
-    "total_participants": 370
+    "held_count": 18,
+    "total_participants": 390
   },
   "upcoming": [
     {
@@ -39,6 +39,11 @@
     }
   ],
   "past": [
+    {
+      "ym": "2026年12月",
+      "label": "地域の介護予防の集まりでのAI体験",
+      "area": "名古屋市西区"
+    },
     {
       "ym": "2026年11月",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
