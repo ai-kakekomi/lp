@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04 07:06",
+  "generated": "2026-12-05 22:08",
   "stats": {
     "held_count": 18,
     "total_participants": 390
@@ -36,6 +36,22 @@
       "endorsement": "名古屋市教育委員会",
       "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20270116-nishi",
       "capacity": 50
+    },
+    {
+      "uid": "akk-20270207-itabashi",
+      "title": "スマホでAIとおしゃべりしよう はじめてのAI体験教室",
+      "ymd": "2027-02-07",
+      "date_label": "2027年2月7日（日）",
+      "time_label": "10:00〜11:30",
+      "doors_label": "9:30",
+      "place_label": "板橋区立グリーンホール 702会議室（東京都板橋区栄町36-1）",
+      "access": "東武東上線「大山」駅 北口から徒歩約5分／都営三田線「板橋区役所前」駅 A3出口から徒歩約5分",
+      "fee": "無料",
+      "bring": "スマホ・筆記用具",
+      "apply_required": true,
+      "endorsement": "",
+      "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20270207-itabashi",
+      "capacity": 12
     }
   ],
   "past": [
