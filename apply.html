@@ -109,7 +109,7 @@ a.apply-link{display:block; text-align:center; padding:14px; border-radius:30px;
   // 空のままだと「プレビューモード」（送信先未接続・デモ表示）で動く。
   var GAS_URL = "https://script.google.com/macros/s/AKfycbw0q9gLfRX1QSiJHOHvS2fYIr4-4J4qeaborx2e0tnMftWLQGJZRQb82xDcbPEq4rEh/exec";
 
-  var TEL = "050-1792-9953";
+  var TEL = ["050","1792","9953"].join("-"); // ページの文字に番号を残さない（迷惑電話の名簿に集められないように）
 
   // ===== file:// で直接開いたとき用のデモデータ =====
   // 本番（ai-kakekomi.com 上）では events-public.json の実データを読む。
