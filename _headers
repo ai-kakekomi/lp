@@ -1,0 +1,51 @@
+# Cloudflare（Workers 静的アセット）のレスポンスヘッダー。_redirects と同じく設定として読まれ、配信はされない。
+# 2026-11-12 脆弱性診断（初回、t0532）の指摘を受けて追加。
+#
+# CSP に入れている外部ドメイン（サイト内を grep して洗い出したもの。増やすときはここに足す）
+#   style-src   fonts.googleapis.com          … Google Fonts の CSS
+#   font-src    fonts.gstatic.com             … Google Fonts のフォント本体
+#   img-src     scdn.line-apps.com            … LINE 友だち追加ボタンの画像
+#   connect-src uzavspfdkfwrefwbdbrd.supabase.co … 寄附の振込連絡（kifu）・アンケート（survey）
+#               zipcloud.ibsnet.co.jp         … 寄附フォームの郵便番号→住所
+#               script.google.com / script.googleusercontent.com … 教室の申込（apply・トップの空き状況。GAS は googleusercontent へ転送する）
+#   frame-src   www.youtube-nocookie.com      … cfj の動画
+#   form-action formspree.io                  … お問い合わせ・仲間募集・説明会・共済のフォーム
+#
+# インラインの <script> と style="" をたくさん使っているので、script-src / style-src に 'unsafe-inline' が要る。
+# 外したいときは、インラインのスクリプトを .js に出してから。
+#
+# PAY.JP のカード寄附を組み込むときに足すもの（payjp.js v2 と 3-D セキュア。組み込み時に PAY.JP の文書で確認）:
+#   script-src https://js.pay.jp / frame-src https://js.pay.jp / connect-src https://api.pay.jp
+# Turnstile を入れるとき（internal #23）:
+#   script-src https://challenges.cloudflare.com / frame-src https://challenges.cloudflare.com
+
+/*
+  Strict-Transport-Security: max-age=31536000
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), usb=()
+  Content-Security-Policy: default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: blob: https://scdn.line-apps.com; connect-src 'self' https://uzavspfdkfwrefwbdbrd.supabase.co https://zipcloud.ibsnet.co.jp https://script.google.com https://script.googleusercontent.com; frame-src https://www.youtube-nocookie.com; form-action 'self' https://formspree.io https://uzavspfdkfwrefwbdbrd.supabase.co; frame-ancestors 'self'; base-uri 'self'; object-src 'none'; upgrade-insecure-requests
+
+# 辞典の記事テンプレート（{{SLUG}} のまま）は検索に出さない（t0512）
+/wiki/templates/*
+  X-Robots-Tag: noindex
+
+# かけこみアプリ（submodule。HTML 側に canonical が無い）の正規 URL をヘッダーで示す（t0512）
+# アプリ側のリポジトリに <link rel="canonical"> を入れたら、ここは消してよい
+/apps/bus-seat/
+  Link: <https://ai-kakekomi.com/apps/bus-seat/>; rel="canonical"
+/apps/bus-seat/manual
+  Link: <https://ai-kakekomi.com/apps/bus-seat/manual>; rel="canonical"
+/apps/flyer-prompt/
+  Link: <https://ai-kakekomi.com/apps/flyer-prompt/>; rel="canonical"
+/apps/food-label/
+  Link: <https://ai-kakekomi.com/apps/food-label/>; rel="canonical"
+/apps/food-label/manual
+  Link: <https://ai-kakekomi.com/apps/food-label/manual>; rel="canonical"
+/apps/food-label/rules
+  Link: <https://ai-kakekomi.com/apps/food-label/rules>; rel="canonical"
+/apps/single-parent-lifesim/
+  Link: <https://ai-kakekomi.com/apps/single-parent-lifesim/>; rel="canonical"
+/apps/single-parent-lifesim/manual
+  Link: <https://ai-kakekomi.com/apps/single-parent-lifesim/manual>; rel="canonical"
