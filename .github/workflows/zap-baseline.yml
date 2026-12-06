@@ -1,0 +1,22 @@
+# ZAP の基本診断（passive スキャン。サイトに攻撃は送らず、見えるページの弱点を調べる）
+# PAY.JP のセキュリティ申告「定期的な脆弱性診断」のため。四半期ごと（1・4・7・10月の1日）と手動で回す（lp #4、t0532）
+name: ZAP baseline
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 1 1,4,7,10 *"
+permissions:
+  contents: read
+  issues: write
+jobs:
+  zap:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: ZAP baseline scan
+        uses: zaproxy/action-baseline@v0.15.0
+        with:
+          target: "https://ai-kakekomi.com/"
+          allow_issue_writing: false
+          fail_action: false
+          cmd_options: "-a"
