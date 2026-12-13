@@ -1,24 +1,24 @@
 {
-  "generated": "2026-11-05 20:43",
-  "count": 13,
-  "total_participants": 198,
+  "generated": "2026-12-13 18:58",
+  "count": 21,
+  "total_participants": 425,
   "classes": [
     {
       "date": "2026-03-15",
       "date_label": "2026年3月15日（日）",
-      "label": "第1回 AI教室（名古屋・ナディアパーク）",
+      "label": "第1回 AI教室",
       "participants": 2
     },
     {
       "date": "2026-04-25",
       "date_label": "2026年4月25日（土）",
-      "label": "第2回 AI体験教室（西生涯学習センター）",
+      "label": "第2回 AI体験教室",
       "participants": 6
     },
     {
       "date": "2026-05-23",
       "date_label": "2026年5月23日（土）",
-      "label": "AI体験教室（中村生涯学習センター）",
+      "label": "AI体験教室",
       "participants": 6
     },
     {
@@ -48,7 +48,7 @@
     {
       "date": "2026-09-10",
       "date_label": "2026年9月10日（木）",
-      "label": "シルバーフェスタ シニア求職者向けAI教室 ①",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
       "participants": 10
     },
     {
@@ -60,7 +60,7 @@
     {
       "date": "2026-10-14",
       "date_label": "2026年10月14日（水）",
-      "label": "シルバーフェスタ シニア求職者向けAI教室 ②",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
       "participants": 6
     },
     {
@@ -80,6 +80,54 @@
       "date_label": "2026年11月4日（水）",
       "label": "あさみどりの会 第82回ボランティアスクール 講演「AIとの付き合い方」",
       "participants": 12
+    },
+    {
+      "date": "2026-11-18",
+      "date_label": "2026年11月18日（水）",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
+      "participants": 7
+    },
+    {
+      "date": "2026-11-19",
+      "date_label": "2026年11月19日（木）",
+      "label": "愛知県国際交流協会「国際交流・多文化共生コーディネーター講座」で講座",
+      "participants": 41
+    },
+    {
+      "date": "2026-11-20",
+      "date_label": "2026年11月20日（金）",
+      "label": "NPO法人食品サークルのAIセミナーで基調講演",
+      "participants": 56
+    },
+    {
+      "date": "2026-11-21",
+      "date_label": "2026年11月21日（土）",
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "participants": 26
+    },
+    {
+      "date": "2026-11-23",
+      "date_label": "2026年11月23日（月）",
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "participants": 42
+    },
+    {
+      "date": "2026-12-03",
+      "date_label": "2026年12月3日（木）",
+      "label": "西区社協 ニコニコ西くらぶ AI体験",
+      "participants": 20
+    },
+    {
+      "date": "2026-12-12",
+      "date_label": "2026年12月12日（土）",
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "participants": 21
+    },
+    {
+      "date": "2026-12-13",
+      "date_label": "2026年12月13日（日）",
+      "label": "年金会（社労士・税理士の勉強会）ChatGPT講座",
+      "participants": 14
     }
   ]
 }

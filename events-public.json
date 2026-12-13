@@ -1,42 +1,10 @@
 {
-  "generated": "2026-11-05 20:43",
+  "generated": "2026-12-13 18:58",
   "stats": {
-    "held_count": 13,
-    "total_participants": 198
+    "held_count": 20,
+    "total_participants": 425
   },
   "upcoming": [
-    {
-      "uid": "akk-20261121",
-      "title": "チャッピーと話そう！はじめてのAI体験教室",
-      "ymd": "2026-11-21",
-      "date_label": "2026年11月21日（土）",
-      "time_label": "10:00〜11:30",
-      "doors_label": "9:30",
-      "place_label": "西生涯学習センター（名古屋市西区浄心1-1-45）",
-      "access": "地下鉄鶴舞線「浄心」下車 徒歩すぐ",
-      "fee": "無料",
-      "bring": "スマホ",
-      "apply_required": true,
-      "endorsement": "名古屋市教育委員会",
-      "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20261121",
-      "capacity": 50
-    },
-    {
-      "uid": "akk-20261219",
-      "title": "チャッピーと話そう！はじめてのAI体験教室",
-      "ymd": "2026-12-12",
-      "date_label": "2026年12月12日（土）",
-      "time_label": "10:00〜11:30",
-      "doors_label": "9:30",
-      "place_label": "西生涯学習センター 視聴覚室（名古屋市西区浄心1-1-45）",
-      "access": "地下鉄鶴舞線「浄心」下車 徒歩すぐ",
-      "fee": "無料",
-      "bring": "スマホ",
-      "apply_required": true,
-      "endorsement": "名古屋市教育委員会",
-      "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20261219",
-      "capacity": 50
-    },
     {
       "uid": "akk-20270116-nishi",
       "title": "チャッピーと話そう！はじめてのAI体験教室",
@@ -52,79 +20,158 @@
       "endorsement": "名古屋市教育委員会",
       "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20270116-nishi",
       "capacity": 50
+    },
+    {
+      "uid": "akk-20270207-itabashi",
+      "title": "スマホでAIとおしゃべりしよう はじめてのAI体験教室",
+      "ymd": "2027-02-07",
+      "date_label": "2027年2月7日（日）",
+      "time_label": "10:00〜11:30",
+      "doors_label": "9:30",
+      "place_label": "板橋区立グリーンホール 702会議室（東京都板橋区栄町36-1）",
+      "access": "東武東上線「大山」駅 北口から徒歩約5分／都営三田線「板橋区役所前」駅 A3出口から徒歩約5分",
+      "fee": "無料",
+      "bring": "スマホ・筆記用具",
+      "apply_required": true,
+      "endorsement": "",
+      "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20270207-itabashi",
+      "capacity": 12
     }
   ],
   "past": [
     {
-      "ym": "2026年11月",
-      "label": "あさみどりの会 第82回ボランティアスクール 講演「AIとの付き合い方」"
+      "ym": "2026年12月",
+      "label": "年金会（社労士・税理士の勉強会）ChatGPT講座",
+      "area": "名古屋市東区"
+    },
+    {
+      "ym": "2026年12月",
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
+      "note_url": "https://note.com/ai_kakekomi/n/n15d4ee1d9b7b"
+    },
+    {
+      "ym": "2026年12月",
+      "label": "西区社協 ニコニコ西くらぶ AI体験",
+      "area": "名古屋市西区"
     },
     {
       "ym": "2026年11月",
-      "label": "星ヶ丘ミライテラスマルシェ 出店（AI体験デモ）"
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市中村区",
+      "note_url": "https://note.com/ai_kakekomi/n/n0b7ac9e1cd82"
+    },
+    {
+      "ym": "2026年11月",
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
+      "note_url": "https://note.com/ai_kakekomi/n/n92208311cd7a"
+    },
+    {
+      "ym": "2026年11月",
+      "label": "NPO法人食品サークルのAIセミナーで基調講演",
+      "area": "名古屋市千種区",
+      "note_url": "https://note.com/ai_kakekomi/n/n227fa13d1a72"
+    },
+    {
+      "ym": "2026年11月",
+      "label": "愛知県国際交流協会「国際交流・多文化共生コーディネーター講座」で講座",
+      "area": "名古屋市中区",
+      "note_url": "https://note.com/ai_kakekomi/n/nf3b2507ae504"
+    },
+    {
+      "ym": "2026年11月",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
+      "area": "春日井市",
+      "note_url": "https://note.com/ai_kakekomi/n/n1073cb6bd3c8"
+    },
+    {
+      "ym": "2026年11月",
+      "label": "あさみどりの会 第82回ボランティアスクール 講演「AIとの付き合い方」",
+      "area": "名古屋市千種区",
+      "note_url": "https://note.com/ai_kakekomi/n/na2c254ad1a42"
+    },
+    {
+      "ym": "2026年11月",
+      "label": "星ヶ丘ミライテラスマルシェ 出店（AI体験デモ）",
+      "area": "名古屋市千種区",
+      "note_url": "https://note.com/ai_kakekomi/n/n4168d366ff96"
     },
     {
       "ym": "2026年10月",
       "label": "ひとり親向けAI教室（ファミリーステーションRin共催）",
+      "area": "日進市",
       "note_url": "https://note.com/ai_kakekomi/n/n7033d285c33c"
     },
     {
       "ym": "2026年10月",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
       "note_url": "https://note.com/ai_kakekomi/n/n7033d285c33c"
     },
     {
       "ym": "2026年10月",
-      "label": "シルバーフェスタ シニア求職者向けAI教室 ②"
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
+      "area": "江南市"
     },
     {
       "ym": "2026年10月",
       "label": "Code for Japan Summit 2026 で登壇「無料AI教室を全国へ」",
+      "area": "東京都千代田区",
       "note_url": "https://note.com/ai_kakekomi/n/nbc4e2ba2ac8b"
     },
     {
       "ym": "2026年9月",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
       "note_url": "https://note.com/ai_kakekomi/n/nc71c1fc3293e"
     },
     {
       "ym": "2026年9月",
-      "label": "シルバーフェスタ シニア求職者向けAI教室 ①",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
+      "area": "半田市",
       "note_url": "https://note.com/ai_kakekomi/n/n734068e3a9f1"
     },
     {
       "ym": "2026年8月",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
       "note_url": "https://note.com/ai_kakekomi/n/n31082a881fa5"
     },
     {
       "ym": "2026年7月",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
       "note_url": "https://note.com/ai_kakekomi/n/nfa7de1e07ae1"
     },
     {
       "ym": "2026年7月",
       "label": "阪急交通社 添乗員向けAI教室",
+      "area": "名古屋市中村区",
       "note_url": "https://note.com/ai_kakekomi/n/n4814d51cfd9e"
     },
     {
       "ym": "2026年6月",
       "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
       "note_url": "https://note.com/ai_kakekomi/n/n2913f3472ab3"
     },
     {
       "ym": "2026年5月",
-      "label": "AI体験教室（中村生涯学習センター）",
+      "label": "AI体験教室",
+      "area": "名古屋市中村区",
       "note_url": "https://note.com/ai_kakekomi/n/n176930e8666a"
     },
     {
       "ym": "2026年4月",
-      "label": "第2回 AI体験教室（西生涯学習センター）",
+      "label": "第2回 AI体験教室",
+      "area": "名古屋市西区",
       "note_url": "https://note.com/ai_kakekomi/n/n717a228abb92"
     },
     {
       "ym": "2026年3月",
-      "label": "第1回 AI教室（名古屋・ナディアパーク）",
+      "label": "第1回 AI教室",
+      "area": "名古屋市中区",
       "note_url": "https://note.com/ai_kakekomi/n/n1e9fbdbd70ae"
     }
   ]
