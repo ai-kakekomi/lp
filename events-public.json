@@ -1,26 +1,10 @@
 {
-  "generated": "2026-12-05 22:08",
+  "generated": "2026-12-13 18:58",
   "stats": {
-    "held_count": 18,
-    "total_participants": 390
+    "held_count": 20,
+    "total_participants": 425
   },
   "upcoming": [
-    {
-      "uid": "akk-20261219",
-      "title": "チャッピーと話そう！はじめてのAI体験教室",
-      "ymd": "2026-12-12",
-      "date_label": "2026年12月12日（土）",
-      "time_label": "10:00〜11:30",
-      "doors_label": "9:30",
-      "place_label": "西生涯学習センター 視聴覚室（名古屋市西区浄心1-1-45）",
-      "access": "地下鉄鶴舞線「浄心」下車 徒歩すぐ",
-      "fee": "無料",
-      "bring": "スマホ",
-      "apply_required": true,
-      "endorsement": "名古屋市教育委員会",
-      "apply_url": "https://ai-kakekomi.com/apply.html?uid=akk-20261219",
-      "capacity": 50
-    },
     {
       "uid": "akk-20270116-nishi",
       "title": "チャッピーと話そう！はじめてのAI体験教室",
@@ -57,7 +41,18 @@
   "past": [
     {
       "ym": "2026年12月",
-      "label": "地域の介護予防の集まりでのAI体験",
+      "label": "年金会（社労士・税理士の勉強会）ChatGPT講座",
+      "area": "名古屋市東区"
+    },
+    {
+      "ym": "2026年12月",
+      "label": "チャッピーと話そう！はじめてのAI体験教室",
+      "area": "名古屋市西区",
+      "note_url": "https://note.com/ai_kakekomi/n/n15d4ee1d9b7b"
+    },
+    {
+      "ym": "2026年12月",
+      "label": "西区社協 ニコニコ西くらぶ AI体験",
       "area": "名古屋市西区"
     },
     {
