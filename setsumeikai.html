@@ -652,14 +652,17 @@ form { display: flex; flex-direction: column; gap: 20px; }
     '2026-10-17',  // 定期AI教室 ＋ ファミリーステーションRin AI教室
     '2026-11-07',  // 私用（家族の来訪）
     '2026-11-21',  // 西生涯学習センター 定期AI教室
-    '2026-12-19'   // 西生涯学習センター 定期AI教室
+    // 12/19 は西の定期が 12/12 に移ったので開ける
+    '2027-01-02',  // 正月
+    '2027-01-16'   // 西生涯学習センター 定期AI教室
   ];
 
   /* 【土曜以外に臨時で開くときは EXTRA に1行足す】
      休みが続いて次の土曜が遠くなるときの埋め合わせ。曜日も時刻も自由。
      土曜の回と比べて、早いほうが出る。過ぎた行は残しておいても害は無い。 */
   var EXTRA = [
-    { date: '2026-10-04', start: '10:00', end: '10:30' }   // 9/26（私用）・10/3（CfJ）と休みが続くので、日曜に臨時で開く
+    { date: '2026-10-04', start: '10:00', end: '10:30' },  // 9/26（私用）・10/3（CfJ）と休みが続くので、日曜に臨時で開く
+    { date: '2026-12-25', start: '10:00', end: '10:30', url: 'https://meet.google.com/jpd-mate-uxb' }  // 決まっている回（東京の森田さん・小寺さんも同席）に相乗り。Meet が別なので url を書く
   ];
 
   var WEEK = ['日', '月', '火', '水', '木', '金', '土'];
@@ -688,14 +691,14 @@ form { display: flex; flex-direction: column; gap: 20px; }
     for (var i = 0; i < 120; i++) {
       var day = new Date(now.getFullYear(), now.getMonth(), now.getDate() + i);
       var key = ymd(day);
-      var start = null, end = null;
+      var start = null, end = null, url = null;
       for (var j = 0; j < EXTRA.length; j++) {
-        if (EXTRA[j].date === key) { start = EXTRA[j].start; end = EXTRA[j].end; }
+        if (EXTRA[j].date === key) { start = EXTRA[j].start; end = EXTRA[j].end; url = EXTRA[j].url || null; }
       }
       if (!start && day.getDay() === 6 && SKIP.indexOf(key) < 0) { start = SLOT_START; end = SLOT_END; }
       if (!start) continue;
       if (i === 0 && nowMinutes >= minutes(end)) continue;
-      return { day: day, start: start, end: end };
+      return { day: day, start: start, end: end, url: url };
     }
     return null;   /* 4か月先まで開ける回が無い。そのときは確定枠なしで出す */
   }
@@ -716,6 +719,9 @@ form { display: flex; flex-direction: column; gap: 20px; }
     if (elTime) { elTime.textContent = SLOT_START + ' 〜 ' + SLOT_END; }
     if (elLabel) { elLabel.textContent = slotLabel + ' ' + SLOT_START + ' の合同回に参加する'; }
     if (elSec) { elSec.hidden = false; }
+    /* 臨時の回で Meet が別のときは、入室URLを差し替える */
+    var elJoin = document.querySelector('.slot-join-url');
+    if (elJoin && slot.url) { elJoin.href = slot.url; elJoin.textContent = slot.url.replace('https://', ''); }
   }
 
   var dates   = document.getElementById('dates');
