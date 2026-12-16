@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-13 21:00",
+  "generated": "2026-12-17 03:54",
   "stats": {
-    "held_count": 20,
-    "total_participants": 425
+    "held_count": 22,
+    "total_participants": 450
   },
   "upcoming": [
     {
@@ -39,6 +39,16 @@
     }
   ],
   "past": [
+    {
+      "ym": "2026年12月",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
+      "area": "刈谷市"
+    },
+    {
+      "ym": "2026年12月",
+      "label": "企業・団体向けAI研修",
+      "area": "大府市"
+    },
     {
       "ym": "2026年12月",
       "label": "年金会（社労士・税理士の勉強会）ChatGPT講座",

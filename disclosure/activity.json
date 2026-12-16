@@ -1,7 +1,7 @@
 {
-  "generated": "2026-12-13 21:00",
-  "count": 21,
-  "total_participants": 425,
+  "generated": "2026-12-17 03:54",
+  "count": 23,
+  "total_participants": 450,
   "classes": [
     {
       "date": "2026-03-15",
@@ -128,6 +128,18 @@
       "date_label": "2026年12月13日（日）",
       "label": "年金会（社労士・税理士の勉強会）ChatGPT講座",
       "participants": 14
+    },
+    {
+      "date": "2026-12-16",
+      "date_label": "2026年12月16日（水）",
+      "label": "企業・団体向けAI研修",
+      "participants": 14
+    },
+    {
+      "date": "2026-12-16",
+      "date_label": "2026年12月16日（水）",
+      "label": "シルバーフェスタ シニア求職者向けAI教室",
+      "participants": 11
     }
   ]
 }
