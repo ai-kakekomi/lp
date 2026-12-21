@@ -1,8 +1,8 @@
 {
-  "generated": "2026-12-18 02:08",
+  "generated": "2026-12-22 06:17",
   "stats": {
-    "held_count": 22,
-    "total_participants": 450
+    "held_count": 23,
+    "total_participants": 469
   },
   "upcoming": [
     {
@@ -55,6 +55,11 @@
     }
   ],
   "past": [
+    {
+      "ym": "2026年12月",
+      "label": "シルバー人材センター 初心者AI講習",
+      "area": "稲沢市"
+    },
     {
       "ym": "2026年12月",
       "label": "シルバーフェスタ シニア求職者向けAI教室",
